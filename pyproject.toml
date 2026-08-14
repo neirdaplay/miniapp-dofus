@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dofus-auto-focus"
+version = "1.0.0"
+description = "Bascule automatiquement sur la fenetre du personnage qui joue son tour (Dofus Retro, multi-comptes)"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.21"]
+
+[project.scripts]
+dofus-focus = "dofus_focus.__main__:main"
+
+[tool.setuptools]
+packages = ["dofus_focus"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
